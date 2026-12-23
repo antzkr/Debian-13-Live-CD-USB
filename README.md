@@ -49,12 +49,13 @@ Also note that the build script can only be built from Debian-based linux deskto
 
 # INSTALLATION
 1. Make executable and run script on a debian-based linux system:
+```bash
+chmod +x livecd-build-script-multi-desktop-github-3.xx.sh
+sudo ./livecd-build-script-multi-desktop-github-3.xx.sh
+```
 
-    chmod +x livecd-build-script-multi-desktop-github-3.xx.sh
-    sudo ./livecd-build-script-multi-desktop-github-3.xx.sh
 
-
-2. Build ISO is saved to your home directory ($HOME/LIVE_BOOT). You can customize the build directory by changing the script LIVE_DIR variable. A SHA256 hash is generated if you want to distribute and validate authenticity.
+2. Build ISO is saved to your home directory (LIVE_BOOT). You can customize the build directory by changing the script LIVE_DIR variable. A SHA256 hash is generated if you want to distribute and validate authenticity.
 
 3. Flash to CD/DVD/USB with your favorite imaging tool and boot. UEFI and legacy BIOS are both supported.
 
