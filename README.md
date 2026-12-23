@@ -48,15 +48,15 @@ Anything less will make the user experience a real struggle. The exception is if
 Also note that the build script can only be built from Debian-based linux desktop environments. Other linux derivatives such as Arch, Fedora or Slackware are not supported.
 
 # INSTALLATION
-To install, make executable and run script on a debian-based linux system:
+1. Make executable and run script on a debian-based linux system:
 
     chmod +x livecd-build-script-multi-desktop-github-3.xx.sh
     sudo ./livecd-build-script-multi-desktop-github-3.xx.sh
 
 
-Build ISO is saved to your home directory ($HOME/LIVE_BOOT). You can customize the build directory by changing the script LIVE_DIR variable. A SHA256 hash is generated if you want to distribute and validate authenticity.
+2. Build ISO is saved to your home directory ($HOME/LIVE_BOOT). You can customize the build directory by changing the script LIVE_DIR variable. A SHA256 hash is generated if you want to distribute and validate authenticity.
 
-Flash to CD/DVD/USB with your favorite imaging tool and boot. UEFI and legacy BIOS are both supported.
+3. Flash to CD/DVD/USB with your favorite imaging tool and boot. UEFI and legacy BIOS are both supported.
 
 # DEFAULT SETTINGS
 - LANGUAGE: US English
